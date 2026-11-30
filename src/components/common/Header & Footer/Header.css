@@ -1,0 +1,101 @@
+.redaction-35-regular {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.redaction-35-bold {
+    font-family: "Redaction 35", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.redaction-35-regular-italic {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: .2rem 2rem;
+    align-items: center;
+    background-color: var(--accent-bg);
+    font-family: "Redaction 35", serif;
+    height: 5dvh;
+    min-height:100px
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-family: "Redaction 35", serif;
+}
+
+.headerLeft {
+    display: flex;
+    gap: 1rem;
+}
+
+.headerLeft img {
+    border-radius: 50%;
+    height: 60px;
+    max-width: 100%;
+    min-width: 60px;
+    align-self: center;
+}
+
+.header a {
+    display: flex;
+    text-decoration: none;
+    color:rgb(243, 221, 251);
+    font-size: 1.2rem;
+}
+
+.header a:hover {
+    color: var(--accent);
+}
+
+.logout {
+    color:rgb(243, 221, 251);
+    font-size: 1.2rem;
+    background: none;
+    border: none;
+    font-family: "Redaction 35", serif;
+    display: flex;
+    align-self: end;
+    padding: 0px;
+}
+
+nav {
+    border-left:2px solid rgb(243, 221, 251);
+    padding-left: 1rem;
+}
+
+.logout:hover {
+    color: var(--accent);
+    cursor: pointer;
+}
+
+.headerRight {
+    justify-self: center;
+    font-family: "Redaction 35", serif;
+
+}
+
+.headerRight h2 {
+    font-family: "Redaction 35", serif;
+    font-size: 2rem;
+}
+
+.headerRight strong {
+    color: peachpuff;
+    transition: font-size 0.5s;
+}
+
+.headerRight strong:hover {
+    font-size: 3rem;
+}

@@ -1,0 +1,57 @@
+.redaction-35-regular {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.redaction-35-bold {
+    font-family: "Redaction 35", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.redaction-35-regular-italic {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.buffer {
+    padding: 1rem;
+}
+
+.newPostingTitle {
+    font-family: "Redaction 35", serif;
+    font-size: 4rem;
+}
+
+.eachPost {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-family: "Redaction 35", serif;
+    background: var(--accent-bg);
+    max-width: 80%;
+    margin: auto;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid var(--accent-border);
+}
+
+.eachPost h2 {
+    font-family: "Redaction 35", serif;
+    font-size: 2rem;
+}
+
+.individualPost {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    border-radius: 1rem;
+    padding: 8px;
+}
+
+.individualPost a {
+    text-decoration: none;
+    color: var(--text);
+}

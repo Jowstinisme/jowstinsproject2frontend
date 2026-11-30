@@ -1,0 +1,112 @@
+.redaction-35-regular {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.redaction-35-bold {
+    font-family: "Redaction 35", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.redaction-35-regular-italic {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.commentSection {
+    display: flex;
+    flex-direction: column;
+    background: var(--accent-bg);
+    width: 90%;
+    margin: auto;
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.commentsPleaseLogin {
+    font-family: "Redaction 35", serif;
+    font-size: 2rem;
+}
+
+.commentsTitleThing {
+    font-family: "Redaction 35", serif;
+    font-size: 3rem;
+    color: #e5e4e7;
+}
+
+.noCommentsWarning {
+    font-family: "Redaction 35", serif;
+    font-size: 1.5rem;
+}
+
+.commentSubmission {
+    display: flex;
+    flex-direction: column;
+    max-width: 80%;
+    margin: auto;
+    gap: 1rem;
+    padding-bottom: 2rem;
+}
+
+.commentButton {
+    padding: 8px;
+    padding-right: 15px;
+    padding-left: 15px;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    font-family: "Redaction 35", serif;
+    font-size: 16px;
+    margin: auto;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.commentButton:hover {
+    background-color: var(--accent-bg);
+}
+
+.commentSubmission textarea {
+    font-family: "Redaction 35", serif;
+    font-size: 1rem;
+    background: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    width: 100%;
+}
+
+.existingComments {
+    font-family: "Redaction 35", serif;
+    background: var(--accent-bg);
+    display: flex;
+    flex-direction: column;
+    padding-right: 40px;
+}
+
+.existingComments h4 {
+    font-size: 2rem;
+    align-self: center;
+    color: #e5e4e7;
+}
+
+.existingComments ul {
+
+}
+
+.individualCommentThingy {
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.author {
+    border-bottom: 1px solid var(--accent-border);
+    margin: auto;
+    color: var(--text-h);
+}

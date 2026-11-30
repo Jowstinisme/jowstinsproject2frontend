@@ -1,0 +1,65 @@
+.redaction-35-regular {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.redaction-35-bold {
+    font-family: "Redaction 35", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.redaction-35-regular-italic {
+    font-family: "Redaction 35", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.hateIHateIHate {
+    padding-top: 2rem;
+}
+
+.loginForm {
+    display: flex;
+    flex-direction: column;
+    max-width: 80%;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid var(--accent-border);
+    background: var(--accent-bg);
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.loginHeading {
+    font-family: "Redaction 35", serif;
+    font-size: 36px;
+}
+
+.loginUsername, .loginPassword{
+    padding: 5px;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    font-family: "Redaction 35", serif;
+    font-size: 16px;
+}
+
+.loginForm button {
+    padding: 8px;
+    padding-right: 15px;
+    padding-left: 15px;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    font-family: "Redaction 35", serif;
+    font-size: 16px;
+    margin: auto;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.loginForm button:hover {
+    background-color: var(--social-bg);
+}
